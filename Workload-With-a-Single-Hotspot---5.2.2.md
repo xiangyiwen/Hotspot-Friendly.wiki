@@ -1,5 +1,5 @@
 
-## 5.2.1 Benefits of Dirty Writes and Dirty Reads (5% hotspot write)
+## 5.2.2 Variable Transaction Size
 
 ## Configurations:
 
