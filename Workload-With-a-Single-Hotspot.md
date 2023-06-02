@@ -1,4 +1,4 @@
-# Workload With a Single Hotspot
+
 ## 5.2.1 Benefits of Dirty Writes and Dirty Reads (100% hotspot write)
 
 ## Configurations:
