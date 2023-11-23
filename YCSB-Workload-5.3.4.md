@@ -15,7 +15,7 @@
 
 
 ## Result Image:
-![](https://github.com/xiangyiwen/Hotspot-Friendly/blob/Hotspot-Friendly/YCSB_Images/ycsb_3.png)
+![](https://github.com/xiangyiwen/Hotspot-Friendly/blob/Hotspot-Friendly/YCSB_Images/ycsb_4.png)
 
 
 ## Throughputs:
