@@ -15,7 +15,7 @@
     POS_HS               : RANDOM		
     NUM_HS               : 1		
     READ_HOTSPOT_RATIO   : 0
-    ABORT_OPTIMIZATION   : true	
+    ABORT_OPTIMIZATION   : false
     VERSION_CHAIN_CONTROL: false
 
 
