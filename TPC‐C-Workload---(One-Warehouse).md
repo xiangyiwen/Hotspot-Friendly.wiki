@@ -168,7 +168,7 @@
 
 <!-- Table 6 -->
 <details id="table-6">
-  <summary><strong>HOTSPOT-FRIENDLY</strong></summary>
+  <summary><strong>HOTSPOT-FRIENDLY(HF_op2)</strong></summary>
 
 | **THREAD_CNT** | **throughput-1** | **throughput-2** | **throughput-3** | **throughput-4** | **throughput-5** | **Average Throughput** |
 |:--------------:|:----------------:|:----------------:|:----------------:|:----------------:|:----------------:|:----------------------:|
@@ -345,7 +345,7 @@
 </details>    
 
 <details>
-  <summary><strong>HOTSPOT-FRIENDLY</strong></summary>
+  <summary><strong>HOTSPOT-FRIENDLY(HF_op2)</strong></summary>
 
 | **THREAD_CNT** | **abort_rate -1** | **abort_rate -2** | **abort_rate -3** | **abort_rate -4** | **abort_rate -5** | **Average Abort Rate** |
 |:--------------:|:-----------------:|:-----------------:|:-----------------:|:-----------------:|:-----------------:|:----------------------:|
