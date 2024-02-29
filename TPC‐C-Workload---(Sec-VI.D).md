@@ -1,5 +1,5 @@
 
-## 5.4.2 Variable Warehouses
+## Variable Warehouses
 
 ## Configurations:
 
