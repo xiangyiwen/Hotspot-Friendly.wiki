@@ -1,5 +1,5 @@
 
-## 5.3.1 Read-Intensive Workload
+## Read-Intensive Workload
 
 ## Configurations:
 
@@ -15,7 +15,7 @@
 
 
 ## Result Image:
-![](https://github.com/xiangyiwen/Hotspot-Friendly/blob/Hotspot-Friendly/YCSB_Images/ycsb_1.png)
+![](https://github.com/xiangyiwen/Hotspot-Friendly/blob/Hotspot-Friendly/Revised_Images/YCSB/YCSB_1.png)
 
 
 ## Throughputs:
