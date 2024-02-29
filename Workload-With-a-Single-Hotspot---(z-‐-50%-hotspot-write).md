@@ -1,5 +1,5 @@
 
-## 5.2.1 Benefits of Dirty Writes and Dirty Reads (50% hotspot write)
+## Varying Number of Threads (50% hotspot write)
 
 ## Configurations:
 
