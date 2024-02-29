@@ -1,5 +1,5 @@
 
-## 5.3.4 Varying Contention Level
+## Varying Contention Level
 
 ## Configurations:
 
@@ -15,7 +15,7 @@
 
 
 ## Result Image:
-![](https://github.com/xiangyiwen/Hotspot-Friendly/blob/Hotspot-Friendly/YCSB_Images/ycsb_4.png)
+![](https://github.com/xiangyiwen/Hotspot-Friendly/blob/Hotspot-Friendly/Revised_Images/YCSB/YCSB_3.png)
 
 
 ## Throughputs:
