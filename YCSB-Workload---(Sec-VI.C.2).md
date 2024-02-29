@@ -1,5 +1,5 @@
 
-## 5.3.2 Update-Heavy Workload
+## Update-Heavy Workload
 
 ## Configurations:
 
@@ -14,7 +14,7 @@
     SYNTHETIC_YCSB       : FALSE
 
 ## Result Image:
-![](https://github.com/xiangyiwen/Hotspot-Friendly/blob/Hotspot-Friendly/YCSB_Images/ycsb_2.png)
+![](https://github.com/xiangyiwen/Hotspot-Friendly/blob/Hotspot-Friendly/Revised_Images/YCSB/YCSB_2.png)
 
 
 ## Throughputs:
