@@ -1,5 +1,5 @@
 
-## 5.2.2 Variable Transaction Size
+## Variable Transaction Size
 
 ## Configurations:
 
@@ -18,7 +18,7 @@
 
 
 ## Result Image:
-![](https://github.com/xiangyiwen/Hotspot-Friendly/blob/Hotspot-Friendly/Synthetic_YCSB_Images/syn_2.png)
+![](https://github.com/xiangyiwen/Hotspot-Friendly/blob/Hotspot-Friendly/Revised_Images/Synthetic_YCSB/syn_YCSB_2.png)
 
 
 ## Throughputs:
