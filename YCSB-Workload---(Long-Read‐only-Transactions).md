@@ -1,5 +1,5 @@
 
-## 5.3.3 Long Read-Only Transaction
+## Long Read-Only Transaction
 
 ## Configurations:
 
