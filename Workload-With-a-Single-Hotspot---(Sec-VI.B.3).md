@@ -1,5 +1,5 @@
 
-## 5.2.3 Variable Hotspot Position
+## Variable Hotspot Position
 
 ## Configurations:
 
@@ -19,7 +19,7 @@
 
 
 ## Result Image:
-![](https://github.com/xiangyiwen/Hotspot-Friendly/blob/Hotspot-Friendly/Synthetic_YCSB_Images/syn_3.png)
+![](https://github.com/xiangyiwen/Hotspot-Friendly/blob/Hotspot-Friendly/Revised_Images/Synthetic_YCSB/syn_YCSB_3.png)
 
 
 ## Throughputs:
