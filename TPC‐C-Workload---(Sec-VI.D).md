@@ -10,7 +10,7 @@
 
 
 ## Result Image:
-![](https://github.com/xiangyiwen/Hotspot-Friendly/blob/Hotspot-Friendly/TPC-C_Images/tpcc_2.png)
+![](https://github.com/xiangyiwen/Hotspot-Friendly/blob/Hotspot-Friendly/Revised_Images/TPCC/TPCC_1.png)
 
 
 ## Throughputs:
