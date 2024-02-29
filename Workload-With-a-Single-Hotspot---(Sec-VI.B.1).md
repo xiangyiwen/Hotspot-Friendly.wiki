@@ -1,5 +1,5 @@
 
-## 5.2.1 Benefits of Dirty Writes and Dirty Reads (100% hotspot write)
+## Varying Number of Threads
 
 ## Configurations:
 
@@ -20,7 +20,7 @@
 
 
 ## Result Image:
-![](https://github.com/xiangyiwen/Hotspot-Friendly/blob/Hotspot-Friendly/Synthetic_YCSB_Images/syn_1.1.png)
+![](https://github.com/xiangyiwen/Hotspot-Friendly/blob/Hotspot-Friendly/Revised_Images/Synthetic_YCSB/syn_YCSB_1.png)
 
 
 ## Throughputs:
